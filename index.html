@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GAMEZONE</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: #080d18;
+        color: white;
+        font-family: Arial, sans-serif;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 8%;
+        background: #101827;
+      }
+
+      .logo {
+        color: #00d9ff;
+        font-size: 27px;
+        font-weight: bold;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        transition: 0.3s;
+      }
+
+      nav a:hover {
+        color: #00d9ff;
+      }
+
+      .hero {
+        text-align: center;
+        padding: 130px 20px;
+        background: linear-gradient(135deg, #101827, #12334a);
+      }
+
+      .hero h1 {
+        font-size: 55px;
+        margin-bottom: 20px;
+      }
+
+      .hero p {
+        color: #b8c5d8;
+        font-size: 18px;
+        margin-bottom: 30px;
+      }
+
+      .btn {
+        display: inline-block;
+        background: #00d9ff;
+        color: #001018;
+        padding: 15px 30px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: white;
+        transform: scale(1.05);
+      }
+
+      .games {
+        padding: 75px 8%;
+        text-align: center;
+      }
+
+      .games h2 {
+        font-size: 35px;
+        margin-bottom: 40px;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+      }
+
+      .card {
+        background: #131e30;
+        border-radius: 15px;
+        overflow: hidden;
+        text-align: left;
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 30px #00d9ff22;
+      }
+
+      .card img {
+        width: 100%;
+        display: block;
+      }
+
+      .card-content {
+        padding: 20px;
+      }
+
+      .card h3 {
+        font-size: 23px;
+        margin-bottom: 10px;
+      }
+
+      .card p {
+        color: #aab8cc;
+        line-height: 1.5;
+      }
+
+      .about {
+        background: #101827;
+        padding: 75px 20px;
+        text-align: center;
+      }
+
+      .about h2 {
+        font-size: 32px;
+        margin-bottom: 15px;
+      }
+
+      .about p {
+        color: #aab8cc;
+      }
+
+      footer {
+        text-align: center;
+        padding: 25px;
+        color: #8492a6;
+      }
+
+      @media (max-width: 700px) {
+        header {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        nav a {
+          margin: 0 10px;
+        }
+
+        .hero h1 {
+          font-size: 35px;
+        }
+
+        .cards {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">GAMEZONE</div>
+
+      <nav>
+        <a href="#games">Игры</a>
+        <a href="#about">О сайте</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>ТВОЙ ИГРОВОЙ МИР</h1>
+      <p>Открой для себя лучшие игры!</p>
+      <a href="#games" class="btn">Смотреть игры</a>
+    </section>
+
+    <section class="games" id="games">
+      <h2>ПОПУЛЯРНЫЕ ИГРЫ</h2>
+
+      <div class="cards">
+        <div class="card">
+          <img
+            src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg"
+            alt="GTA 5"
+          />
+          <div class="card-content">
+            <h3>GTA 5</h3>
+            <p>Открытый мир, автомобили и приключения.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://cdn.cloudflare.steamstatic.com/steam/apps/1672970/header.jpg"
+            alt="Minecraft"
+          />
+          <div class="card-content">
+            <h3>Minecraft</h3>
+            <p>Строй, исследуй и создавай собственный мир.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://cdn.cloudflare.steamstatic.com/steam/apps/976310/header.jpg"
+            alt="Mortal Kombat 11"
+          />
+          <div class="card-content">
+            <h3>Mortal Kombat 11</h3>
+            <p>Знаменитая серия файтингов.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>О GAMEZONE</h2>
+      <p>Сайт для настоящих любителей видеоигр.</p>
+    </section>
+
+    <footer>© 2026 GAMEZONE. Все права защищены.</footer>
+  </body>
+</html>
